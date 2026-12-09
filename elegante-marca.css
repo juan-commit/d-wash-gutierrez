@@ -56,5 +56,5 @@ body #servicios .card .button { width: fit-content; min-height: 40px; padding: .
 @media (max-width: 390px) { body #servicios .cards { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .hero-card, .cards .card, #afiches .posters > a, .cards .button { transition: none; } .hero-card:is(:hover,:focus-visible), .cards .card:is(:hover,:focus-within), #afiches .posters > a:is(:hover,:focus-visible) { translate: none; } }
 
-.site-footer .footer-nav .footer-phone { display:flex; align-items:center; gap:.55rem; }
+.site-footer .footer-nav .footer-phone { display:flex; align-items:center; justify-content:flex-start; gap:.55rem; }
 .site-footer .footer-phone svg { flex:none; color:var(--accent-yellow); }
