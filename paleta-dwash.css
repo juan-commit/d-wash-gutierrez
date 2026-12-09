@@ -1,0 +1,26 @@
+:root {
+  color-scheme: dark;
+  --bg-primary: #0B0F14;
+  --bg-surface: #131A22;
+  --border-subtle: #232E3C;
+  --accent-yellow: #F5C518;
+  --accent-yellow-hover: #D9AA0E;
+  --accent-turquoise: #19A7CE;
+  --accent-turquoise-soft: rgba(25, 167, 206, 0.14);
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --ink: var(--bg-primary);
+  --panel: var(--bg-surface);
+  --line: var(--border-subtle);
+  --gold: var(--accent-yellow);
+  --text: var(--text-primary);
+  --soft: var(--text-secondary);
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+body { background: var(--bg-primary); color: var(--text-primary); }
+.button.primary { background: var(--accent-yellow); color: var(--bg-primary); }
+.button.primary:hover { background: var(--accent-yellow-hover); color: var(--bg-primary); }
+.button.secondary:hover { background: var(--accent-turquoise-soft); border-color: var(--accent-turquoise); color: var(--text-primary); }
+[data-revealed] { animation: dwash-reveal .45s ease-out both; }
+@keyframes dwash-reveal { from { opacity: .05; transform: translateY(13px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { [data-revealed] { animation: none; } }

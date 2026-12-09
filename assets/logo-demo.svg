@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 116">
+<title>Autolavado Demo</title>
+<text x="180" y="44" fill="#1765ad" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="900" letter-spacing="4">AUTOLAVADO</text>
+<text x="180" y="91" fill="#c62836" text-anchor="middle" font-family="Georgia,serif" font-size="50" font-weight="bold">Demo</text>
+<path d="M77 107 Q180 92 283 107" stroke="#1765ad" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>

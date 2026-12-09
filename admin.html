@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es-NI">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Administración | D’ WASH Gutierrez</title>
+<link rel="icon" href="assets/logo-dwash.png">
+<link rel="stylesheet" href="paleta-dwash.css"><link rel="stylesheet" href="agenda-elegante.css">
+<script defer src="contact.js"></script><script defer src="demo.js"></script><script defer src="movimiento.js"></script>
+</head>
+<body class="workflow">
+<header><nav aria-label="Navegación"><a class="work-brand" href="./index.html"><img src="assets/logo-dwash.png" alt="" width="44" height="44"><span>D’ WASH Gutierrez</span></a><a class="outline" href="./index.html">Inicio</a></nav></header>
+<main class="work-wrap work-admin">
+<h1>Panel de administración</h1>
+    <section class="booking-card" id="agenda">
+      
+      <form id="admin-login">
+  <h2>Iniciá sesión</h2>
+  <label>Usuario<input name="username" autocomplete="username" required></label>
+  <label>Contraseña<input name="password" type="password" autocomplete="current-password" required></label>
+  <div class="actions"><button class="button">Ingresar</button><button class="outline" type="button" id="fill-admin">Completar credenciales</button></div>
+  <p id="login-status" role="status"></p>
+</form>
+      <div id="admin" hidden>
+        <div class="panel-toolbar"><p>Consultas y visitas</p><button id="exit" class="outline" type="button">Salir</button></div>
+        <ul class="demo-list" id="appointments"></ul>
+        <p id="agenda-status" role="status"></p>
+      </div>
+    </section>
+  <div id="follow-up" class="client-grid follow-up" hidden>
+    <section class="booking-card" id="historial">
+      <h2>Historial de consultas y visitas</h2>
+      <form id="search"><label>Placa o teléfono<input name="query" required></label><button class="outline">Buscar historial</button></form>
+      <p id="search-status" role="status"></p>
+      <ul id="history-results" class="demo-list"></ul>
+    </section>
+    <section class="booking-card" id="retorno">
+      <h2>Campaña de retorno</h2>
+      <p>Personas con permiso de seguimiento, al menos 30 días desde su última visita y sin una cita activa.</p>
+      <ul class="demo-list" id="campaign"></ul>
+    </section>
+  </div>
+  <dialog id="quote" class="booking-card" aria-labelledby="quote-title">
+    <h2 id="quote-title">Preparar cotización</h2>
+    <form id="quote-form">
+      <label>Monto estimado en córdobas<input name="amount" type="number" min="1" max="999999" step="0.01" required></label>
+      <label>Alcance y condiciones<textarea name="scope" rows="3" maxlength="350" required></textarea></label>
+      <div class="actions"><button class="button">Guardar cotización</button><button id="cancel-quote" type="button" class="outline">Cancelar</button></div>
+    </form>
+  </dialog>
+  <dialog id="preview" class="booking-card" aria-labelledby="preview-title">
+    <h2 id="preview-title"></h2>
+    <p id="preview-recipient"></p>
+    <div class="reminder-box"><pre id="message"></pre></div>
+    <p><a id="local-return" class="text-link" hidden>Revisar el enlace de regreso</a></p>
+    <p>Revisá el mensaje antes de enviarlo por WhatsApp.</p>
+    <div class="actions">
+      <a id="open-whatsapp" class="button" target="_blank" rel="noopener noreferrer"><img src="assets/whatsapp.svg" alt="" width="20" height="20"> Abrir WhatsApp</a>
+      <form method="dialog"><button class="outline">Cerrar</button></form>
+    </div>
+  </dialog>
+</main>
+</body></html>

@@ -1,0 +1,60 @@
+
+.dwash-wordmark{
+  display:flex;flex-direction:column;gap:3px;min-width:0;
+  color:#fff;font-family:"Plus Jakarta Sans",system-ui,sans-serif;
+}
+.site-footer .dwash-wordmark small,
+body .dwash-wordmark small{
+  display:block;margin:0;color:#f1f4fc;font-size:clamp(.66rem,1.1vw,.79rem);
+  font-weight:700;line-height:1.12;letter-spacing:0;
+}
+body .dwash-wordmark strong{
+  display:block;margin:0;color:#fff;font-size:clamp(1.16rem,2.15vw,2rem);
+  font-weight:800;letter-spacing:.012em;line-height:1;text-transform:uppercase;
+}
+body > header .brand img,.site-footer .footer-brand img,.proposal-admin header .brand .brand-mark{
+  width:clamp(52px,6vw,75px);height:auto;aspect-ratio:752/684;object-fit:contain;
+  background:none;clip-path:none;flex:none;
+}
+.proposal-admin header .brand{display:flex;align-items:center;gap:10px;width:auto}
+@media(max-width:480px){
+  body > header .brand,.proposal-admin header .brand{gap:7px}
+  .proposal-admin header .brand .brand-mark{width:48px}
+  .proposal-admin header nav > a:last-child{text-align:right;font-size:.83rem}
+}
+
+:root{--ink:#090e19;--panel:#121b2a;--text:#faf7f1;--gold:#f5bd53;--soft:#d4dbe6;font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+body > header .brand img,.site-footer .footer-brand img{aspect-ratio:1;width:50px;height:50px;border-radius:50%}
+.hero-card{padding:1rem;display:flex;gap:1rem;align-items:center;background:#101927c9}
+.hero-images::after{background:linear-gradient(90deg,#070c18f7,#080d1bb8 50%,#080d1b60),linear-gradient(0deg,#080d1bc9,transparent)}
+.posters figure{margin:0}.posters img{max-height:32rem;object-fit:contain;background:#101624}.posters figcaption{position:static;padding:.75rem;text-align:center}
+.location-map{width:100%;min-height:240px;border:1px solid var(--line);border-radius:1rem}
+#ubicacion{min-height:65svh}.footer-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:2rem}.footer-grid h2{font-size:1rem;letter-spacing:0}.footer-bottom{display:flex;justify-content:space-between;padding-block:1rem;gap:1rem}
+@media(max-width:600px){.footer-grid{grid-template-columns:1fr;gap:1rem}.hero-card{width:100%}.brand{min-width:0}.dwash-wordmark strong{font-size:1.02rem}}
+
+.hero-service-icon{color:var(--gold);flex:none}
+
+body > header { background: var(--bg-primary); }
+.hero-images::after { background: linear-gradient(90deg,#0B0F14f5,#0B0F14b0 54%,#0B0F1470); }
+.hero-card { background: #131A22dd; }
+.hero-card, .cards .card, #afiches .posters > a, .cards .button { transition: translate .22s ease, border-color .22s ease, background-color .22s ease, box-shadow .22s ease; }
+.hero-card:is(:hover,:focus-visible), .cards .card:is(:hover,:focus-within), #afiches .posters > a:is(:hover,:focus-visible) { translate: 0 -4px; border-color: var(--accent-turquoise); box-shadow: 0 8px 25px #0005; }
+body #servicios .cards { grid-template-columns: repeat(4,minmax(0,1fr)); gap: .85rem; }
+body #servicios .card.featured { grid-column: auto; }
+body #servicios .card .media { margin: 0; aspect-ratio: 8/5; min-height: 0; }
+body #servicios .card img { height: 100%; width: 100%; object-fit: cover; }
+body #servicios .card > div { padding: .85rem; display: flex; flex-direction: column; gap: .4rem; height: auto; }
+body #servicios .card h3 { font-size: 1.02rem; margin: 0; }
+body #servicios .card p { font-size: .89rem; min-height: 3em; margin: 0; }
+body #servicios .card .button { width: fit-content; min-height: 40px; padding: .42rem .65rem; font-size: .85rem; }
+.business-hours { margin: 1rem 0 1.25rem; max-width: 530px; }
+.business-hours div { display: flex; flex-wrap: wrap; gap: .3rem 1rem; justify-content: space-between; padding: .6rem 0; border-bottom: 1px solid var(--border-subtle); }
+.business-hours dd { margin: 0; color: var(--text-secondary); }
+.coverage-map { min-width: 0; }
+.coverage-map p { margin: .45rem 0 0; }
+@media (max-width: 900px) { body #servicios .cards { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 390px) { body #servicios .cards { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .hero-card, .cards .card, #afiches .posters > a, .cards .button { transition: none; } .hero-card:is(:hover,:focus-visible), .cards .card:is(:hover,:focus-within), #afiches .posters > a:is(:hover,:focus-visible) { translate: none; } }
+
+.site-footer .footer-nav .footer-phone { display:flex; align-items:center; gap:.55rem; }
+.site-footer .footer-phone svg { flex:none; color:var(--accent-yellow); }

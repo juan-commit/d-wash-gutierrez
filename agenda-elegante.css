@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+body.workflow { margin: 0; }
+.workflow a { color: inherit; text-decoration: none; }
+.workflow [hidden] { display: none !important; }
+.workflow header { border-bottom: 1px solid var(--border-subtle); background: var(--bg-surface); }
+.workflow nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: min(1040px, calc(100% - 32px)); margin: auto; padding: .75rem 0; }
+.work-brand { display: flex; align-items: center; gap: .6rem; font-weight: 800; }
+.work-brand img { border-radius: 50%; }
+.work-wrap { width: min(1040px, calc(100% - 32px)); margin: 2.8rem auto; }
+.work-client { max-width: 640px; }
+.work-wrap h1 { margin: 0 0 .6rem; font-size: clamp(1.9rem, 6vw, 3.25rem); letter-spacing: -.04em; }
+.work-wrap p { line-height: 1.55; color: var(--text-secondary); }
+.workflow form:not([method="dialog"]), .workflow .booking-card, .workflow .demo-list li { padding: clamp(1rem, 4vw, 1.5rem); background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: .9rem; }
+.booking-card form:not([method="dialog"]) { padding: 0; border: 0; }
+#agenda:has(#admin[hidden]) { max-width: 430px; }
+.workflow form label { display: grid; gap: .4rem; margin-bottom: .8rem; color: var(--text-primary); font-weight: 650; font-size: .92rem; }
+.workflow :is(input:not([type="checkbox"]), select, textarea) { width: 100%; padding: .7rem .8rem; min-height: 44px; border: 1px solid #46586e; border-radius: .55rem; background: var(--bg-primary); color: var(--text-primary); font: inherit; }
+.workflow textarea { resize: vertical; }
+.workflow input::placeholder { color: var(--text-secondary); }
+.workflow :focus-visible { outline: 2px solid var(--accent-turquoise); outline-offset: 3px; }
+.workflow button { font: inherit; cursor: pointer; }
+.workflow :is(.button,.outline) { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; padding: .55rem .9rem; min-height: 42px; border-radius: .55rem; border: 1px solid var(--border-subtle); font-weight: 750; }
+.workflow .button { background: var(--accent-yellow); color: var(--bg-primary); }
+.workflow .button:hover { background: var(--accent-yellow-hover); }
+.workflow .outline { background: var(--bg-primary); color: var(--text-primary); }
+.workflow .outline:hover { background: var(--accent-turquoise-soft); border-color: var(--accent-turquoise); }
+.workflow .actions, .workflow .panel-toolbar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+.workflow .panel-toolbar { justify-content: space-between; }
+.workflow .form-grid, .workflow .client-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .8rem; }
+.workflow .follow-up { margin-top: 1rem; }
+.workflow .consent { display: flex; align-items: start; gap: .6rem; }
+.workflow .consent input { accent-color: var(--accent-yellow); }
+.workflow dialog { width: min(520px, calc(100% - 32px)); color: var(--text-primary); }
+.workflow dialog::backdrop { background: #000b; }
+.workflow pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.workflow .demo-list { list-style: none; padding: 0; display: grid; gap: .75rem; }
+.workflow .demo-list button { margin: 0 .45rem .35rem 0; }
+.workflow [role="status"] { color: var(--accent-yellow); }
+.workflow [role="status"]:empty { display: none; }
+@media (max-width: 570px) { .workflow .client-grid, .workflow .form-grid { grid-template-columns: 1fr; gap: 0; } .workflow .client-grid > * + * { margin-top: .8rem; } }
+
+.quote-inline { background: var(--bg-primary); border-block: 1px solid var(--border-subtle); scroll-margin-top: 95px; }
+.quote-inline .work-wrap { margin-block: 0; }
+.quote-inline form { margin-top: 1rem; }
+.quote-inline .work-client > p { margin-bottom: 1rem; }
+body > header .admin-access { min-height: 42px; white-space: nowrap; }
+@media (max-width: 540px) {
+  body > header .admin-access { font-size: .82rem; min-height: 38px; padding: .3rem .55rem; }
+  body > header .socials { gap: .3rem; }
+  body > header .socials .social { width: 34px; height: 38px; }
+  body > header .nav { gap: .5rem; width: calc(100% - 24px); }
+}
